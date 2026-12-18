@@ -16,22 +16,6 @@ The project covers eight weeks of restaurant transactions from March to April:
 - **20 menu items**
 - **8 servers**
 
-## Table of contents
-
-- [Project overview](#project-overview)
-- [Objectives](#objectives)
-- [Dataset](#dataset)
-- [Data cleaning](#data-cleaning)
-- [Analysis](#analysis)
-- [Pivot Tables](#pivot-tables)
-- [Dashboard](#dashboard)
-- [Key insights](#key-insights)
-- [Recommendations](#recommendations)
-- [Tools used](#tools-used)
-- [Repository contents](#repository-contents)
-- [Conclusion](#conclusion)
-- [Source documentation](#source-documentation)
-
 ## [![Project overview](https://img.shields.io/badge/01-Project%20overview-c05621)](#project-overview)
 
 SavorMetrics turns restaurant operations data into a single-screen interactive decision tool. The workflow starts in the relational MySQL database `savormetrics_db`, continues through Excel Power Query and Power Pivot, and ends with an interactive dashboard.
@@ -297,5 +281,3 @@ The project includes an important limitation: gross food margin is revenue minus
 
 - [Original Medium article](https://medium.com/@infolinkmuoki/whats-really-on-the-menu-turning-450-restaurant-orders-into-business-insights-b67971f8a8ad)
 - [Dennis Muoki on Medium](https://medium.com/@infolinkmuoki)
-
-The screenshots in `Images/` were downloaded from the image URLs embedded in the original article. See [`ATTRIBUTION.md`](ATTRIBUTION.md) for the exact source mapping.
