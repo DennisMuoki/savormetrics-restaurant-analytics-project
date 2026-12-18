@@ -16,10 +16,6 @@ The project covers eight weeks of restaurant transactions from March to April:
 - **20 menu items**
 - **8 servers**
 
-This repository is based on [“What’s Really on the Menu? Turning 450 Restaurant Orders into Business Insights”](https://medium.com/@infolinkmuoki/whats-really-on-the-menu-turning-450-restaurant-orders-into-business-insights-b67971f8a8ad), written by [Dennis Muoki](https://medium.com/@infolinkmuoki).
-
-> **Accuracy note:** The source article publishes the workflow, screenshots, and documented results, but it does not publish the original Excel workbook or complete row-level dataset. The included Excel file is a documentation companion containing only information explicitly published in the article.
-
 ## Table of contents
 
 - [Project overview](#project-overview)
